@@ -1,0 +1,13 @@
+var legal_hero_bg_jpg_asset_default = {
+	version: 1,
+	asset_id: "f0518e64-75ad-4b0d-a69a-f1ee87f75063",
+	project_id: "3594b256-2ee3-409d-90d6-99ee9ab5a264",
+	url: "/__l5e/assets-v1/f0518e64-75ad-4b0d-a69a-f1ee87f75063/legal-hero-bg.jpg",
+	r2_key: "a/v1/3594b256-2ee3-409d-90d6-99ee9ab5a264/f0518e64-75ad-4b0d-a69a-f1ee87f75063/legal-hero-bg.jpg",
+	original_filename: "legal-hero-bg.jpg",
+	size: 137801,
+	content_type: "image/jpeg",
+	created_at: "2026-07-05T03:34:16Z"
+};
+//#endregion
+export { legal_hero_bg_jpg_asset_default as t };
